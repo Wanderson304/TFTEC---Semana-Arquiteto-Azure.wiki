@@ -1,7 +1,7 @@
 
 <div align="center">
 
-### Bem-vindo ao Script Zeus 365 ! <br>
+### Seja Bem-vindo ao GitHub de ajuda do evento TFTEC SAA! <br>
   
 ![image](https://github.com/user-attachments/assets/1100871a-b503-4d59-aed9-589825680cf4)
 
