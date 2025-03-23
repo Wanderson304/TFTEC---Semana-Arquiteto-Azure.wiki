@@ -7,7 +7,7 @@
 
 <code style="color : green"> Temporada 2 - 2024 - | Evento organizado pela TFTEC CLOUD</code> <br> 
 
-[CLIQUE AQUI O PARA ACESSAR O MENU](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/wiki/00-%E2%80%90-Menu) <br>
+[CLIQUE AQUI PARA ACESSAR O MENU](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/wiki/00-%E2%80%90-Menu) <br>
 
 </div>
 
