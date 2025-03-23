@@ -16,5 +16,6 @@
 <br>
 
 > [!IMPORTANT]
-> MICROSOFT DESCONTINUOU O GERECIMANENTO DO OFFICE 365 USANDO O MODULO MS OLINE QUE USA POWERSHELL. ESTAMOS MIGRANDO O SCRIPT PARA MS GRAPH. 
+> Esse GitHub foi criado por membros da comunidade tftec e não responsabiliza a tftec cloud por textos ou problemas gerados durante o uso. 
+> O objetivo é que todos os participantes possam ter uma fonte de conhecimento para juntos solucionar eventuais dúvidas e problemas técnicos do evento. 
 <br>
