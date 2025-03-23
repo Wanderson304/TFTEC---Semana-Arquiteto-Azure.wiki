@@ -6,7 +6,7 @@
 [CRONOGRAMA OFICIAL DO EVENTO](https://saa.tftec.com.br/aluno/course/semana-arquiteto-azure/section/362/resource/3014/) <br>
 [PLATAFORMA EAD DO EVENTO](https://saa.tftec.com.br/aluno/) <br>
 
-Clique nos links abaixo para acessar a base de erros conhecido de cada fase do evento
+Use os links abaixo para acessar a base de erros conhecidos de cada fase do evento
 
 [FASE - PENSEI EM AZURE. VOCÊ CONHECE ? | Dia 07/04]() <br>
 [FASE - VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ? | Dia 08/04]() <br>
