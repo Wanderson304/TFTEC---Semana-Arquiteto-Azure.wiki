@@ -5,8 +5,6 @@
   
 ![image](https://github.com/user-attachments/assets/069a1aad-08ba-4e92-98ad-933bc270ac20)
 
-[CRÉDITOS](https://github.com/Wanderson304/Script-Zeus-365/wiki/Cr%C3%A9ditos) <br>
-
 <code style="color : green"> Temporada 2 - 2024 - | Evento organizado pela TFTEC CLOUD</code> <br> 
 
 [CLIQUE AQUI O PARA ACESSAR O MENU](https://github.com/Wanderson304/Script-Zeus-365/wiki/Instala%C3%A7%C3%A3o) <br>
