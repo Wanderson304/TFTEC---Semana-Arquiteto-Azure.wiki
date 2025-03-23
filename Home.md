@@ -3,7 +3,7 @@
 
 ### Seja Bem-vindo ao GitHub de ajuda do evento TFTEC SAA! <br>
   
-![image](https://github.com/user-attachments/assets/1100871a-b503-4d59-aed9-589825680cf4)
+![image](https://github.com/user-attachments/assets/069a1aad-08ba-4e92-98ad-933bc270ac20)
 
 [CRÉDITOS](https://github.com/Wanderson304/Script-Zeus-365/wiki/Cr%C3%A9ditos) <br>
 
