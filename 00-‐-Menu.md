@@ -8,8 +8,8 @@
 
 Use os links abaixo para acessar a base de erros conhecidos de cada fase do evento
 
-[FASE - PENSEI EM AZURE. VOCÊ CONHECE ? | Dia 07/04]() <br>
-[FASE - VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ? | Dia 08/04]() <br>
-[FASE - QUEREMOS OPERAR NO AZURE. COMO INICIAMOS ? | Dia 09/04]() <br>
-[FASE - OK VAMOS IMPLEMENTAR CLOUD NO AZURE  | Dia 10/04]() <br>
-[FASE - A CCONCLUSÃO DO PROJETO  | Dia 14/04]() <br>
+[FASE - PENSEI EM AZURE. VOCÊ CONHECE ? | Dia 07/04]() <br><br>
+[FASE - VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ? | Dia 08/04]() <br><br>
+[FASE - QUEREMOS OPERAR NO AZURE. COMO INICIAMOS ? | Dia 09/04]() <br><br>
+[FASE - OK VAMOS IMPLEMENTAR CLOUD NO AZURE  | Dia 10/04]() <br><br>
+[FASE - A CCONCLUSÃO DO PROJETO  | Dia 14/04]() <br><br>
