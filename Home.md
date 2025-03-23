@@ -1,18 +1,20 @@
-<br>
-
-> [!IMPORTANT]
-> MICROSOFT DESCONTINUOU O GERECIMANENTO DO OFFICE 365 USANDO O MODULO MS OLINE QUE USA POWERSHELL. ESTAMOS MIGRANDO O SCRIPT PARA MS GRAPH. 
-<br>
 
 <div align="center">
 
 ### Bem-vindo ao Script Zeus 365 ! <br>
   
-![Zeus6](https://github.com/user-attachments/assets/25c417dc-6545-4691-baaa-b46f2054c9e0) <br>
+![image](https://github.com/user-attachments/assets/1100871a-b503-4d59-aed9-589825680cf4)
+
 [CRÉDITOS](https://github.com/Wanderson304/Script-Zeus-365/wiki/Cr%C3%A9ditos) <br>
 
-<code style="color : green"> Versão 1.2.1 - Fix-IT | Atualizado em 04/01/2025 às 16:40 AM</code> <br> 
+<code style="color : green"> Temporada 2 - 2024 - | Evento organizado pela TFTEC CLOUD</code> <br> 
 
-[VEJA AQUI O PASSO A PASSO PARA INSTALAÇÃO](https://github.com/Wanderson304/Script-Zeus-365/wiki/Instala%C3%A7%C3%A3o) <br>
+[CLIQUE AQUI O PARA ACESSAR O MENU](https://github.com/Wanderson304/Script-Zeus-365/wiki/Instala%C3%A7%C3%A3o) <br>
 
 </div>
+
+<br>
+
+> [!IMPORTANT]
+> MICROSOFT DESCONTINUOU O GERECIMANENTO DO OFFICE 365 USANDO O MODULO MS OLINE QUE USA POWERSHELL. ESTAMOS MIGRANDO O SCRIPT PARA MS GRAPH. 
+<br>
