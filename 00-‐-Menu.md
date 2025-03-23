@@ -5,6 +5,7 @@
 
 [CRONOGRAMA OFICIAL DO EVENTO](https://saa.tftec.com.br/aluno/course/semana-arquiteto-azure/section/362/resource/3014/) <br>
 [PLATAFORMA EAD DO EVENTO](https://saa.tftec.com.br/aluno/) <br>
+[CANAL OFICIAL DE AJUDA DO EVENTO NO TELEGRAM](https://web.telegram.org/k/) <br>
 
 Use os links abaixo para acessar a base de erros conhecidos de cada fase do evento
 
