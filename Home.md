@@ -7,7 +7,7 @@
 
 <code style="color : green"> Temporada 2 - 2024 - | Evento organizado pela TFTEC CLOUD</code> <br> 
 
-[CLIQUE AQUI O PARA ACESSAR O MENU](https://github.com/Wanderson304/Script-Zeus-365/wiki/Instala%C3%A7%C3%A3o) <br>
+[CLIQUE AQUI O PARA ACESSAR O MENU](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/wiki/00-%E2%80%90-Menu) <br>
 
 </div>
 
