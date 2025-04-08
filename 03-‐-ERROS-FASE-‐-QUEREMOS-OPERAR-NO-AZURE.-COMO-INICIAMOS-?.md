@@ -2,7 +2,7 @@
   
 ![image](https://github.com/user-attachments/assets/069a1aad-08ba-4e92-98ad-933bc270ac20)
 
-<code style="color : green"> Temporada 2 - 2024 - | Evento organizado pela TFTEC CLOUD</code> <br> 
+<code style="color : green"> Temporada 2 - 2025 - | Evento organizado pela TFTEC CLOUD</code> <br> 
 
 </div>
 
