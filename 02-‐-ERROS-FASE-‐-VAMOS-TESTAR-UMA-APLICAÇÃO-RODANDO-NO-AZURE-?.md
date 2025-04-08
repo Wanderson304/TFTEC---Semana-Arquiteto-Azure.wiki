@@ -13,8 +13,8 @@
 Dica - [Uso de Ferramenta  MRemote](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) - Usada para gestão de acesso remoto <br>
 By: Thiago Matos
 
-Dica - Senha padrão banco infra local:
-Usuário: adminsql
-Senha: Partiunuvem@2024
+Dica - Use a senha padrão no banco da infra local: <br>
+Usuário: adminsql <br>
+Senha: Partiunuvem@2024 <br>
 
 
