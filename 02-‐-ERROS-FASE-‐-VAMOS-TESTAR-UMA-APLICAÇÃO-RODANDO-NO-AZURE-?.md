@@ -11,3 +11,4 @@
 **ERROS CONHECIDOS DA FASE ‐ VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ?**
 
 [Dica de acesso remoto - Ferramenta MRemote](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) <br>
+By: Thiago Matos
