@@ -10,5 +10,5 @@
 
 **ERROS CONHECIDOS DA FASE - PENSEI EM AZURE. VOCÊ CONHECE ?**
 
-[[ERRO:]][Falha ao criar uma conta trial - "Unable to validate your phone number"](https://github.com/TFTEC/intensivao-az104/issues/1) <br>
+[[ERRO:]] [Falha ao criar uma conta trial - "Unable to validate your phone number"](https://github.com/TFTEC/intensivao-az104/issues/1) <br>
 By: Luiz Felipe Ruiz
