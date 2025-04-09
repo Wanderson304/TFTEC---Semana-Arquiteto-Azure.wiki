@@ -49,7 +49,7 @@ By: Edesan Tomaz
 
 ===========================================================================
 
-[[Erro:]] [Versão SQL server Gratuita não está disponível na região (US) East US](Versão SQL server Gratuita não está disponível na região (US) East US) <br>
+[[Erro:]] [Versão SQL server Gratuita não está disponível na região (US) East US](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/2) <br>
 
 
 
