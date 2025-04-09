@@ -25,7 +25,10 @@ Instalar o Remote Connection Manager
 [BAIXE AQUI](https://learn.microsoft.com/pt-br/sysinternals/downloads/rdcman) <br>
 
 Instalar o IIS  <br>
+
+```
 Install-WindowsFeature -name Web-Server -IncludeManagementTools
+```
 
 Instalar o .net core  <br>
 [BAIXE AQUI](https://dotnet.microsoft.com/pt-br/download/dotnet/8.0) 
