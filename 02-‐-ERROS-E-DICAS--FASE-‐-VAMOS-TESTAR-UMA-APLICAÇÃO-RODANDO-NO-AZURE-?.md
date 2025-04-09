@@ -49,6 +49,8 @@ By: Edesan Tomaz
 
 ===========================================================================
 
+[[Erro:]] [Versão SQL server Gratuita não está disponível na região (US) East US](Versão SQL server Gratuita não está disponível na região (US) East US) <br>
+
 
 
 
