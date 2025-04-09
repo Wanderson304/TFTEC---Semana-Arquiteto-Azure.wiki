@@ -10,7 +10,7 @@
 
 **ERROS CONHECIDOS DA FASE ‐ VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ?**
 
-Dica - [Uso de Ferramenta  MRemote](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) - Usada para gestão de acesso remoto <br>
+Dica - [Uso de Ferramenta  MRemote - ACESSE AQUI](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) - Usada para gestão de acesso remoto <br>
 By: Thiago Matos
 
 Dica - Use a senha padrão no banco da infra local: <br>
