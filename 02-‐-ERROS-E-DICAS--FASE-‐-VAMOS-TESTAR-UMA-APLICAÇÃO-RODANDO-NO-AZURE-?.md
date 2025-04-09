@@ -51,6 +51,14 @@ By: Edesan Tomaz
 
 [[Erro:]] [Versão SQL server Gratuita não está disponível na região (US) East US](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/2) <br>
 
+===========================================================================
+
+**Dica**
+
+COMO INICIAR SERVIÇOS DO SQL AUTOMATICAMENTE
+
+[COMO INICIAR SERVIÇOS DO SQL AUTOMATICAMENTE](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/3) 
+
 
 
 
