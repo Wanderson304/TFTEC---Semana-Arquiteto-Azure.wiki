@@ -10,11 +10,41 @@
 
 **ERROS CONHECIDOS DA FASE ‐ VAMOS TESTAR UMA APLICAÇÃO RODANDO NO AZURE ?**
 
-Dica - [Uso de Ferramenta  MRemote - ACESSE AQUI](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) - Usada para gestão de acesso remoto <br>
+**Dica**
+
+[Uso de Ferramenta de acesso remoto  MRemote - ACESSE AQUI](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/1) - Usada para gestão de acesso remoto <br>
+
 By: Thiago Matos
 
-Dica - Use a senha padrão no banco da infra local: <br>
-Usuário: adminsql <br>
-Senha: Partiunuvem@2024 <br>
+===========================================================================
+
+**Dica**
+
+Links utilizados na aula:
+Instalar o Remote Connection Manager
+[BAIXE AQUI](https://learn.microsoft.com/pt-br/sysinternals/downloads/rdcman) <br>
+
+Instalar o IIS  <br>
+Install-WindowsFeature -name Web-Server -IncludeManagementTools
+
+Instalar o .net core  <br>
+[BAIXE AQUI](https://dotnet.microsoft.com/pt-br/download/dotnet/8.0) 
+
+Baixar o pacote da aplicação  <br>
+[BAIXE AQU](https://stodiskdesafio.blob.core.windows.net/saa2025/Aplicacao.zip) <br>>
+
+Usuário e Senha do SQL Server  <br>
+
+User: adminsql
+Pass: Partiunuvem@2024
+
+Logar com usuário administrador e cadastrar usuários
+User: admin@tftec.com.br
+Pass: Partiunuvem@2024
+
+
+===========================================================================
+
+
 
 
