@@ -31,17 +31,18 @@ Instalar o .net core  <br>
 [BAIXE AQUI](https://dotnet.microsoft.com/pt-br/download/dotnet/8.0) 
 
 Baixar o pacote da aplicação  <br>
-[BAIXE AQU](https://stodiskdesafio.blob.core.windows.net/saa2025/Aplicacao.zip) <br>>
+[BAIXE AQU](https://stodiskdesafio.blob.core.windows.net/saa2025/Aplicacao.zip) 
 
 Usuário e Senha do SQL Server  <br>
 
-User: adminsql
-Pass: Partiunuvem@2024
+User: adminsql <br>
+Pass: Partiunuvem@2024 
 
-Logar com usuário administrador e cadastrar usuários
-User: admin@tftec.com.br
-Pass: Partiunuvem@2024
+Logar com usuário administrador e cadastrar usuários <br>
+User: admin@tftec.com.br <br>
+Pass: Partiunuvem@2024 
 
+By: Edesan Tomaz
 
 ===========================================================================
 
