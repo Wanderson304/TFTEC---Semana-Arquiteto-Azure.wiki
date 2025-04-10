@@ -58,7 +58,3 @@ By: Edesan Tomaz
 COMO INICIAR SERVIÇOS DO SQL AUTOMATICAMENTE
 
 [COMO INICIAR SERVIÇOS DO SQL AUTOMATICAMENTE](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/3) 
-
-
-
-
