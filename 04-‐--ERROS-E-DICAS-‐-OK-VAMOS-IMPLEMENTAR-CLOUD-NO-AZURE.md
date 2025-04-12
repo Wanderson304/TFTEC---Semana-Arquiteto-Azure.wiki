@@ -9,3 +9,5 @@
 [<< MENU](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/wiki/00-%E2%80%90-Menu) <br>
 
 **ERROS CONHECIDOS DA FASE - OK VAMOS IMPLEMENTAR CLOUD NO AZURE**
+
+[Erro The Cliente with object id "xxxxxx.xxxxx.xxxx.xxx.' does not have authorization ao tentar criar o Gateway de VPN](https://github.com/Wanderson304/TFTEC---Semana-Arquiteto-Azure/issues/5) <br>
